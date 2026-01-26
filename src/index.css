@@ -5,3 +5,66 @@
 *{
     font-family: Outfit;
 }
+
+@layer base{
+    html{
+        scroll-behavior: smooth;
+    }
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+/* ================================
+   Rich Text – Job Description Page
+   ================================ */
+
+   .rich-text {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #4b5563; /* gray-600 */
+  }
+  
+  /* Paragraph text */
+  .rich-text p {
+    margin-bottom: 1rem;
+    color: #757575;
+  }
+  
+  /* Section headings (Job Description, Key Responsibilities, Skills Required) */
+  .rich-text h2 {
+    font-size: 1.25rem; 
+    font-weight: 600;
+    color: #111827; 
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* Remove extra bold heaviness from <strong> inside h2 */
+  .rich-text h2 strong {
+    font-weight: 600;
+  }
+  
+  /* Ordered lists */
+  .rich-text ol {
+    list-style-type: decimal;
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* List items */
+  .rich-text li {
+    margin-bottom: 0.25rem;
+    padding-left: 0.25rem;
+    color: #7a7b7d; /* gray-700 */
+  }
+  
+  /* Mobile optimization */
+  @media (max-width: 640px) {
+    .rich-text {
+      font-size: 14px;
+      line-height: 1.7;
+    }
+  }
+  
